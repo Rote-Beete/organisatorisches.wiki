@@ -1,4 +1,11 @@
-#Manual
+# Manual
+Es gibt Mitglieder, die nur in der Genossenschaft sind und kein Gemüse beziehen
+Es gibt Mitglieder die einzeln oder gemeinsam einen oder mehrere Gemüseanteile mittels eines Gemüseliefervertrages (GLV) beziehen.
+Den monatlichen Beitrag (€) für die Dauer von einer Saison kann jedes Mitglied selbst festlegen.
+Es gibt je Gemüseliefervertrag eine verantwortliche Person, diese muss auch Genossenschaftsmitglied sein, also Genossenschaftsanteile gezeichnet haben. Ein Genossenschaftsanteil erfordert eine Einlage von 50€.
+Es können je Gemüseliefervertrag mehrere Personen Genossenschaftsmitglied sein und entsprechend Genossenschaftsanteile gezeichnet haben.
+Das Gemüse wird entsprechend der Gemüseanteile je Verteilstation in einer wöchentlichen Lieferung an die Verteilstationen ausgeliefert.
+Jede Gemüseanteil ist man angehalten drei Arbeitseinsätze zu leisten.
 
 ## I Mitglieder und Gemüselieferverträge (GLV)
 
