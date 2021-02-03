@@ -9,7 +9,7 @@ Es können je Gemüseliefervertrag mehrere Personen Genossenschaftsmitglied sein
 Das Gemüse wird entsprechend der Gemüseanteile je Verteilstation in einer wöchentlichen Lieferung an die Verteilstationen ausgeliefert.
 Je Gemüseanteil ist man angehalten drei Arbeitseinsätze pro Saison (Juli bis Juni) zu leisten.
 
-Wer neu Gemüse beziehen will füllt einen Gemüseliefervertrag (GLV) und eine Beitrittserklärung zur Genossenschaft, beides inklusive Unterschrift aus, eine Datenschutzerklärung (wäre das ggf. integrierbar bei erster Anmeldung im Juntagrico) und das Statut müssen ebenfalls unterschrieben werden.
+Wer neu Gemüse beziehen will füllt einen Gemüseliefervertrag (GLV) und eine Beitrittserklärung zur Genossenschaft, beides inklusive Unterschrift aus, eine Datenschutzerklärung (wäre das ggf. integrierbar bei erster Anmeldung im Juntagrico) und das Statut müssen ebenfalls unterschrieben werden. Dann müssen die Einlagen entsprechend der Genossenschaftsanteile überweisen werden. Der Betrag für das Gemüse wird monatlich/vierteljährlich/halbjährlich/jährlich jeweils im Vorraus überweisen.
 
 ## I Mitglieder und Gemüselieferverträge (GLV)
 Reihenfolge entsprechend der Hierarchie im Django
