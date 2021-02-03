@@ -10,6 +10,7 @@ Das Gemüse wird entsprechend der Gemüseanteile je Verteilstation in einer wöc
 Je Gemüseanteil ist man angehalten drei Arbeitseinsätze pro Saison (Juli bis Juni) zu leisten.
 
 ## I Mitglieder und Gemüselieferverträge (GLV)
+Reihenfolge entsprechend der Hierarchie im Django
 
 ### 1."Mitglied" hinzufügen
 
@@ -42,7 +43,7 @@ B "Mitglied" bzw. mehrere "Mitglieder" zuordnen (Bedingung ausreichend Anteilssc
 -> 1.Mitglied ist Hauptverantwortliche Person?
 C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
-FERTIG
+**FERTIG**
 
 ## II Arbeitseinsätze
 
