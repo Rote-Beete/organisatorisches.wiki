@@ -52,3 +52,7 @@ C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 ## III Lieferung
 
 ## IV Kommunikation
+
+## nötige Anpassungen
+> siehe Anteilsscheine
+> "Abotyp" muss in Übersichten im Juntagrico bspw. "Abos" -> "Aktive" = "Alle aktivierten Abos im Überblick" angezeigt werden
