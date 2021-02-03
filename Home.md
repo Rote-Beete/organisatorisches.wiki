@@ -35,8 +35,8 @@ _Zu Beachten:_ Hier fehlen für RB Datenfelder, um die vollständige Genossensch
 
 ### 4. Der Weg zum Abo
 
-#### 1. "Abo-Produkt" anlegen "Gemüse"
-#### 2. "Abo-Größe" anlegen "Anzahl Gemüseanteile / Portionen" (RB) 
+#### 1. "Abo-Produkt" anlegen _"Gemüse"_
+#### 2. "Abo-Größe" anlegen "0,5; 1; 1,5; 2; 3; 4; 5; 6" entsprechen "Anzahl Gemüseanteile / Portionen" (RB) 
 #### 3. "Abo-Typ" anlegen -> entspricht GLV-Nummer bei RB (individueller Preis + Größe bzw. "Anzahl Gemüseanteile)
 #### 4. "Abo anlegen" 
 bringt "Mitglieder" und "Abo-Typen" zusammen"
