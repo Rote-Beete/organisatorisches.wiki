@@ -54,5 +54,9 @@ C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 ## IV Kommunikation
 
 ## nötige Anpassungen
-> siehe Anteilsscheine
 > "Abotyp" muss in Übersichten im Juntagrico bspw. "Abos" -> "Aktive" = "Alle aktivierten Abos im Überblick" angezeigt werden
+
+> siehe Anteilsscheine
+Für die Anteilsscheine fehlen Datenfelder, um die vollständige Genossenschaftsliste nach deutschem Genossenschaftsgesetz zu führen bzw. auszugeben
+_Folgende Angaben sind Pflicht_ (sie bereits bestehenden wären aber eine gute Ergänzung für die Verwaltung)
+GenoNr,	Vorname, Name, Straße, PLZ, Wohnort, Tag des Ewerbs, Grund des Erwerbs, Zahl der weiteren Geschäftsanteile, Tag der Zulassung, Tag des Ausscheidens, Grund des Ausscheidens, Tag der Eintragung
