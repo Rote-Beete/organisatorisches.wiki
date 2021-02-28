@@ -66,7 +66,7 @@ GenoNr,	Vorname, Name, Straße, PLZ, Wohnort, Tag des Ewerbs, Grund des Erwerbs,
 * Postleihzahl = "PLZ" #Mitglieder
 * Ort = "Ort" #Mitglieder
 * Tag des Erwebs = "Ausgestellt am" #Anteilsscheine
-* Grund des Erwerbs = "Notizen"??? (Gründungsmitglied (GM), Beitrittserklärung (BE), Erhöhung, Lohnersatz) 
+* Grund des Erwerbs = "Notizen"??? (Gründungsmitglied (GM), Beitrittserklärung (BE), Erhöhung, Lohnersatz) #Anteilsscheine
 * weitere Geschäftsanteile = "Summe Anteilsscheine" -1 #Anteilsscheine
 * Tag der Zulassung = Tag der Zulassung = "Ausgestellt am" #Anteilsscheine
 * Tag des Ausscheidens = "Gekündigt auf" #Anteilsscheine
