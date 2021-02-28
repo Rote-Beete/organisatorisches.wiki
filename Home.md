@@ -54,9 +54,21 @@ C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 ## IV Kommunikation
 
 ## nötige Anpassungen
-> "Abotyp" muss in Übersichten im Juntagrico bspw. "Abos" -> "Aktive" = "Alle aktivierten Abos im Überblick" angezeigt werden
-
 > siehe Anteilsscheine
 Für die Anteilsscheine fehlen Datenfelder, um die vollständige Genossenschaftsliste nach deutschem Genossenschaftsgesetz zu führen bzw. auszugeben
 _Folgende Angaben sind Pflicht_ (sie bereits bestehenden wären aber eine gute Ergänzung für die Verwaltung)
 GenoNr,	Vorname, Name, Straße, PLZ, Wohnort, Tag des Ewerbs, Grund des Erwerbs, Zahl der weiteren Geschäftsanteile, Tag der Zulassung, Tag des Ausscheidens, Grund des Ausscheidens, Tag der Eintragung
+
+GenoNr- = "Anteilsscheinnummer" (mehrere Anteilsscheine können die gleiche Nummer haben) #Anteilsscheine
+Vorname = "Vorname" #Mitglieder
+Nachname = "Nachname" #Mitglieder
+Straße + HausNr. = "Strasse" #Mitglieder
+Postleihzahl = "PLZ" #Mitglieder
+Ort = "Ort" #Mitglieder
+Tag des Erwebs = "Ausgestellt am" #Anteilsscheine
+Grund des Erwerbs = "Notizen"??? (Gründungsmitglied (GM), Beitrittserklärung (BE), Erhöhung, Lohnersatz) 
+weitere Geschäftsanteile = "Summe Anteilsscheine" -1 #Anteilsscheine
+Tag der Zulassung = Tag der Zulassung = "Ausgestellt am" #Anteilsscheine
+Tag des Ausscheidens = "Gekündigt auf" #Anteilsscheine
+Grund des Ausscheidens = "Notizen" ??? #Mitglied
+Tag der Eintragung = Erzeugt am (wird automatisch erzeugt bei Erstellung des Anteilsscheins) #Anteilsschein
