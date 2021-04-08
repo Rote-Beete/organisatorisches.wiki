@@ -55,7 +55,7 @@ C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 ## nötige Anpassungen
 > siehe Anteilsscheine
-Für die Anteilsscheine fehlen Datenfelder, um die vollständige Genossenschaftsliste nach deutschem Genossenschaftsgesetz zu führen bzw. auszugeben
+Für die Anteilsscheine bzw. Mitglieder fehlen Datenfelder, um die vollständige Genossenschaftsliste nach deutschem Genossenschaftsgesetz zu führen bzw. auszugeben
 _Folgende Angaben sind Pflicht_ (sie bereits bestehenden wären aber eine gute Ergänzung für die Verwaltung)
 GenoNr,	Vorname, Name, Straße, PLZ, Wohnort, Tag des Ewerbs, Grund des Erwerbs, Zahl der weiteren Geschäftsanteile, Tag der Zulassung, Tag des Ausscheidens, Grund des Ausscheidens, Tag der Eintragung
 
@@ -66,11 +66,11 @@ GenoNr,	Vorname, Name, Straße, PLZ, Wohnort, Tag des Ewerbs, Grund des Erwerbs,
 * Postleihzahl = "PLZ" #Mitglieder
 * Ort = "Ort" #Mitglieder
 * Tag des Erwebs = "Ausgestellt am" #Anteilsscheine
-* Grund des Erwerbs = "Notizen"??? (Gründungsmitglied (GM), Beitrittserklärung (BE), Erhöhung) #Anteilsscheine
-WUNSCH: Textfeld mit Beschriftung "Grund des Erwerbs" ODER Menu "Gründungsmitglied", "Beitrittserklärung", "Erhöhung Geschäftsanteile", Lohn???)
+* Grund des Erwerbs = ???
+WUNSCH: Textfeld mit Beschriftung "Grund der Kündigung" ODER Menu "Gründungsmitglied", "Beitrittserklärung", "Erhöhung Geschäftsanteile", Lohn???)
 * weitere Geschäftsanteile = "Summe Anteilsscheine" -1 #Anteilsscheine
 * Tag der Zulassung = Tag der Zulassung = "Ausgestellt am" #Anteilsscheine
 * Tag des Ausscheidens = "Gekündigt auf" #Anteilsscheine
-* Grund des Ausscheidens = "Notizen" ??? #Mitglied
+* Grund des Ausscheidens = ??? #Mitglied
 WUNSCH: Textfeld mit Beschriftung "Grund des Ausscheidens" ODER Menu "Kündigung" , "Ausschluss", "Tod"
 * Tag der Eintragung = Erzeugt am (wird automatisch erzeugt bei Erstellung des Anteilsscheins) #Anteilsschein
