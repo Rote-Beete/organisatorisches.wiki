@@ -44,12 +44,17 @@ _Zu Beachten:_ Hier fehlen für RB Datenfelder, um die vollständige Genossensch
 
 "Abo-Typ" 
 
-Name = GLV-Nummer
-Anzahl benötigter Anteilsscheine = 1 (immer 1 / oder 0,5 & 1 = 1; 1,5 & 2 = 2; 2,5 & 3 = 3 .... )
-Größe = Anzahl Anteile
-Anzahl benötigter Arbeitseinsätze = 3
-Anzahl benötigter Kernarbeitseinsätze = 0 
-*...was genau ist der Unterschied?*
+Name = GLV-Nummer;
+
+Anzahl benötigter Anteilsscheine = 1 (immer 1 / oder 0,5 & 1 = 1; 1,5 & 2 = 2; 2,5 & 3 = 3 .... );
+
+Größe = Anzahl Anteile;
+
+Anzahl benötigter Arbeitseinsätze = 3;
+
+Anzahl benötigter Kernarbeitseinsätze = 0;
+
+*...was genau ist der Unterschied bei den Arbeitseinsätzen?*
 
 
 
