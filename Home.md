@@ -59,11 +59,19 @@ Anzahl benötigter Kernarbeitseinsätze = 0;
 
 
 #### 4. "Abo anlegen" 
+
 bringt "Mitglieder" und "Abo-Typen" zusammen"
-A "Depot" zuordnen
-B "Mitglied" bzw. mehrere "Mitglieder" zuordnen (Bedingung ausreichend Anteilsscheine)     
+
+A "Depot" zuordnen (Verteilstation)
+
+B Startdatum -> 01.07.2021
+
+C Aktivierungsdatum -> 01.07.2021
+
+D "Mitglied" bzw. mehrere "Mitglieder" zuordnen (Bedingung ausreichend Anteilsscheine)     
 -> 1.Mitglied ist Hauptverantwortliche Person?
-C "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
+
+E "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 **FERTIG**
 
