@@ -81,6 +81,10 @@ E "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 ## IV Kommunikation
 
+Als Standardadresse ist **mitgliederverwaltung@rotebeete.org** hinterlegt.
+
+Beim Verschicken von Mails über den "E-Mail-Versand" in Juntagrico muss die Adresse **mitgliederverwaltung@rotebeete.org** ausgewählt werden 
+
 ## nötige Anpassungen
 > siehe Anteilsscheine
 Für die Anteilsscheine bzw. Mitglieder fehlen Datenfelder, um die vollständige Genossenschaftsliste nach deutschem Genossenschaftsgesetz zu führen bzw. auszugeben
