@@ -77,7 +77,8 @@ E "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 ## II Arbeitseinsätze
 
-## Tätigkeitsbereiche (Menu links)
+
+## III Tätigkeitsbereiche (Menu links)
 
 Hier können sich quasi AGs organisieren
 Die Tätigkeitsbereiche werden für die Mitglieder angezeigt (außer man klickt auf versteckt)
@@ -88,9 +89,9 @@ Man kann die Mitglieder den Tätigkeitsbereichen zuordnen.
 
 Die Mitglieder können sich selber ein- und austragen, die Verwantwortliche Person wird jeweils informiert
 
-## III Lieferung
+## IV Lieferung (NOT WORKING)
 
-## IV Kommunikation (Orgaebene)
+## V Kommunikation (Orgaebene)
 
 ### Funktion "E-Mail-Versand" (Hauptmenu links)
 
