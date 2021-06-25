@@ -83,10 +83,19 @@ E "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 ### Funktion "E-Mail-Versand" (Hauptmenu links)
 
+https://juntagrico.rotebeete.org/my/mails
+
 Als Standardadresse ist **mitgliederverwaltung@rotebeete.org** hinterlegt.
 
-Beim Verschicken von Mails über den "E-Mail-Versand" in Juntagrico **muss** die Adresse **mitgliederverwaltung@rotebeete.org** ausgewählt werden 
+Beim Verschicken von Mails über den "E-Mail-Versand" in Juntagrico **MUSS** die Adresse **mitgliederverwaltung@rotebeete.org** ausgewählt werden 
 
+## Funktion "E-Mail an diese [ANZAHL] Mitglieder senden" bei Auswahl nach Kriterium
+
+Mit dieser Funktion kann man nach verschiedenen Kriterien eine Auswahl treffen und kann an die entsprechenden Mitglieder eine Nachricht schreiben.
+
+Als Standardadresse ist **mitgliederverwaltung@rotebeete.org** hinterlegt.
+
+Beim Verschicken von Mails über den "E-Mail-Versand" in Juntagrico **MUSS** die Adresse **mitgliederverwaltung@rotebeete.org** ausgewählt werden 
 
 
 
