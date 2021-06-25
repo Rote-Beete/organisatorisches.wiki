@@ -77,6 +77,12 @@ E "Abo-Bestandteil" gemeint ist "Abo-Typ" zuordnen
 
 ## II Arbeitseinsätze
 
+1. Tätigkeitsbereich anlegen = Arbeitsbereich
+2. Jobart anlegen = Art des Arbeitseinsatzes
+3. Job anlegen = konkreter Arbeitseinsatz
+
+**Job vervielfältigen**
+Jobs -> gewünschten Job in Übersicht auswählen (=Häckchen in Kästchen -> über der Liste "Aktion" auswählen -> "Job mehrfach kopieren" -> "Ausführen bestätigen"
 
 ## III Tätigkeitsbereiche (Menu links)
 
