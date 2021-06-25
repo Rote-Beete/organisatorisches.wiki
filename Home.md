@@ -89,6 +89,14 @@ Als Standardadresse ist **mitgliederverwaltung@rotebeete.org** hinterlegt.
 
 Beim Verschicken von Mails über den "E-Mail-Versand" in Juntagrico **MUSS** die Adresse **mitgliederverwaltung@rotebeete.org** ausgewählt werden 
 
+Hier gibt es verschiedene Optionen für eine Vorauswahl der Mitglieder
+- Gemüseanteil-BezieherIn (inkl. Mitessende) -> bspw. für Wochenmail nutzbar
+- Alle mit Genossenschaftsanteil -> bspw. für Einladungen zur Generalversammlung
+- Alle im System -> nur bei Nachrichten die sehr grundsätzliche Themen der IT berühren oder in "Notfällen"
+- Nur an diese Email(s getrennt durch Leerzeichen) -> da könnt ihr selber Adressen einfügen und durch Leerzeichen trennen
+
+HINWEIS: Die Adressen können auch recht einfach durch Markieren (STRG+A) bspw. in den Thunderbird einfügen **(UNBEDINGT AUF BCC ACHTEN!!!)**. Möglichst trotzem bei "An:" eine Empfänger*innen-Adresse (no-reply@rotebeete.org) eingeben, damit die SPAM-Filter nicht gleich anspringen 
+
 ## Funktion "E-Mail an diese [ANZAHL] Mitglieder senden" bei Auswahl nach Kriterium
 
 Mit dieser Funktion kann man nach verschiedenen Kriterien eine Auswahl treffen und kann an die entsprechenden Mitglieder eine Nachricht schreiben.
